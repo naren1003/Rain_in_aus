@@ -56,6 +56,8 @@ weather data.
 
 6\. Model Evaluation
 
+<img src="https://leetcode-badge-showcase.vercel.app/api?username=Narendra_G_S&animated=true&refresh=20261208" alt="LeetCode Badges" />
+
 
 
 \## Author
